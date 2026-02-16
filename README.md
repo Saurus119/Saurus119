@@ -34,6 +34,6 @@
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [Linkedin]([https://www.linkedin.com/feed/](https://www.linkedin.com/in/jan-kle%C4%8Dka-347870187/))
+- **LinkedIn:** [https://www.linkedin.com/feed/](https://www.linkedin.com/in/jan-kle%C4%8Dka-347870187/)
 ---
 
